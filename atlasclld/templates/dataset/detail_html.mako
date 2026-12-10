@@ -10,7 +10,7 @@
     </div>
 </%def>
 
-<h2>Welcome to ATLAs online</h2>
+<h2>Welcome to ATLAs 2.0 online</h2>
 
 <p class="lead">
     The Areal Typology of Languages of the Americas (ATLAs) is a database of typological features targeting areal linguistic structures in North and South America, collected from language descriptions by a team of <a href="${request.route_url('contributors')}">21 authors</a>.

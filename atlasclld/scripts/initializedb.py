@@ -25,7 +25,7 @@ def main(args):
     data = Data()
     
     dataset = common.Dataset(
-        name="ATLAs",
+        name="ATLAs 2.0",
         id="atlas",
         domain="http://atlas.evolvinglanguage.ch",
         publisher_name="NCCR Evolving Language",
@@ -45,7 +45,7 @@ def main(args):
     lrefs = collections.defaultdict(set)
     all_sources = set()
     for rec in tqdm(Database.from_file(ds.bibpath), desc="Processing sources"):
-        ns = bibtex2source(rec, common.Source)
+        ns = bibtex2source(rec, common.Source, )
         if ns.id not in all_sources:
             all_sources.add(ns.id)
             data.add(common.Source, ns.id, _obj=ns)
